@@ -7,6 +7,7 @@ def interface():
     if user_choice == "a":
         user_input = input("add item to buy")
         shopping_list.add_item(user_input)
+    
 
 
 
